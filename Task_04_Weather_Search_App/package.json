@@ -1,0 +1,12 @@
+{
+  "name": "public-api-weather-search",
+  "version": "1.0.0",
+  "description": "City weather lookup using the free Open-Meteo API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
