@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bookmark Saver</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <p class="eyebrow">YOUR PERSONAL LINK LIBRARY</p>
+      <h1>Bookmark Saver</h1>
+      <p class="subtitle">Save useful websites and find them whenever you need them.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add a new bookmark</h2>
+      <form id="bookmark-form">
+        <label for="title">Website title</label>
+        <input id="title" name="title" type="text" placeholder="e.g. MDN Web Docs" maxlength="100" required>
+
+        <label for="url">Website URL</label>
+        <input id="url" name="url" type="url" placeholder="https://example.com" required>
+
+        <button class="primary" type="submit">+ Save Bookmark</button>
+        <p id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="saved-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR COLLECTION</p>
+          <h2>Saved Bookmarks</h2>
+        </div>
+        <span id="bookmark-count" class="count">0 links</span>
+      </div>
+      <div id="bookmark-list" class="bookmark-list"></div>
+      <p id="empty-message" class="empty" hidden>No bookmarks saved yet. Add your first link above.</p>
+    </section>
+  </main>
+  <footer>Simple Bookmark Saver · Built with HTML, CSS, JavaScript and Express.js</footer>
+  <script src="script.js"></script>
+</body>
+</html>
