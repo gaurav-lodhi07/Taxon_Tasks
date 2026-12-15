@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Directory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="page-header">
+      <p class="eyebrow">STUDENT MANAGEMENT</p>
+      <h1>Student Directory</h1>
+      <p class="subtitle">View the directory and add a student to the list.</p>
+    </header>
+
+    <section class="panel">
+      <h2>Add a Student</h2>
+      <form id="student-form">
+        <label for="student-name">Student name</label>
+        <div class="form-row">
+          <input id="student-name" name="name" type="text"
+                 placeholder="Enter student name" maxlength="80" required>
+          <button type="submit">Add Student</button>
+        </div>
+        <p id="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="directory">
+      <div class="list-heading">
+        <div>
+          <p class="eyebrow">DIRECTORY</p>
+          <h2>All Students</h2>
+        </div>
+        <span id="student-count" class="count">0 students</span>
+      </div>
+      <ul id="student-list" class="student-list"></ul>
+      <p id="empty-message" class="empty" hidden>No students found.</p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
