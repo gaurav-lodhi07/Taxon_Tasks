@@ -1,0 +1,12 @@
+{
+  "name": "simple-portfolio-message-handler",
+  "version": "1.0.0",
+  "description": "A one-page personal portfolio with an Express contact-message endpoint",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
